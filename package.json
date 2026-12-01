@@ -1,0 +1,19 @@
+{
+  "name": "controle-estoque-typescript",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "npm run build && node --test ./src/tests/estoque.test.js",
+    "build": "tsc",
+    "coverage": "npm run build && node --test --experimental-test-coverage ./src/tests/estoque.test.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "typescript": "^7.0.2"
+  }
+}

@@ -1,0 +1,11 @@
+node_modules/
+dist/
+coverage/
+*.js
+*.js.map
+*.d.ts
+*.d.ts.map
+.env
+.env.*
+*.log
+*.bak
